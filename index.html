@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Git Revert Command</title>
+</head>
+<body>
+  <h1>Git Revert Command</h1>
+  <p>
+    The <code>git revert</code> command creates a new commit that undoes the changes from a specific commit,
+    keeping the project history intact.
+  </p>
+  <pre>
+# Revert a specific commit
+git revert <commit_id>
+
+# Revert the last commit
+git revert HEAD
+  </pre>
+  <p>
+    Unlike <code>git reset</code>, <code>git revert</code> does not delete history, making it safer for shared branches.
+  </p>
+</body>
+</html>
